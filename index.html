@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NMR – Not Music Related</title>
+<meta name="description" content="NMR (Not Music Related) is a faceless music entertainment and culture page. Music moments, producer content and local artist talent on Instagram, TikTok and YouTube.">
+<meta property="og:title" content="NMR – Not Music Related">
+<meta property="og:description" content="Music moments, producer content and local artist talent.">
+<meta property="og:image" content="https://notmusicrelated.com/assets/nmr-logo.png">
+<link rel="canonical" href="https://notmusicrelated.com/">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.hero3d{position:relative;height:100vh;min-height:620px;overflow:hidden;background:radial-gradient(ellipse at 60% 45%,#2a0b57 0,#0d0420 55%,#07020f 80%)}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+[hidden]{display:none!important}
+.hero3d .fallback{position:absolute;inset:0;display:grid;place-items:center}
+.hero3d .fallback img{width:min(520px,80%);filter:drop-shadow(0 0 28px rgba(150,40,255,.55))}
+.hero3d::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(7,2,15,.92) 0,rgba(7,2,15,.55) 30%,transparent 60%);pointer-events:none}
+.overlay{z-index:2;position:absolute;left:max(16px,calc((100vw - 1240px)/2));bottom:clamp(28px,8vh,90px);max-width:460px;pointer-events:none}
+.tag{display:inline-block;font:600 12px/1 Inter,sans-serif;letter-spacing:.04em;padding:7px 10px;border-radius:6px;background:rgba(168,85,255,.18);color:var(--accent2);margin-bottom:14px}
+.overlay h1{font-size:clamp(34px,5vw,58px);margin:0 0 12px}
+.overlay h1 em{font-style:normal;color:var(--accent2)}
+.overlay p{color:var(--muted);margin:0 0 18px;max-width:40ch}
+.overlay .cta{pointer-events:auto}
+.scrollhint{z-index:2;position:absolute;right:max(16px,calc((100vw - 1240px)/2));bottom:clamp(28px,8vh,90px);font-size:13px;color:var(--muted);padding:9px 14px;border:1px solid #3a1c6e;border-radius:20px;background:rgba(7,2,15,.6)}
+.nav{position:fixed;left:0;right:0;background:rgba(7,2,15,.35)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:640px){.scrollhint{display:none}.overlay{right:16px}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a href="/" class="brand"><img src="/assets/nmr-logo.webp" alt="NMR" width="96" height="33"></a>
+  <nav><a href="#about">About</a><a href="#follow">Follow</a><a href="#submit">Send a clip</a></nav>
+</header>
+
+<main>
+<section class="hero3d" aria-label="NMR">
+  <div class="fallback" id="fallback" hidden><img src="/assets/nmr-logo.webp" alt="NMR – Not Music Related"></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="overlay">
+    <span class="tag">NOT MUSIC RELATED</span>
+    <h1>Every cable leads <em>back to the music.</em></h1>
+    <p>Studio chaos, producer inside jokes, rappers being rappers, and the local talent nobody has found yet.</p>
+    <div class="cta"><a class="btn" href="https://www.instagram.com/notmusicrelated/">Follow on Instagram</a><a class="btn ghost" href="#submit">Send us a clip</a></div>
+  </div>
+  <span class="scrollhint">Drag to spin · scroll for more</span>
+</section>
+
+<section id="about" class="band">
+  <h2 class="reveal">What you'll find here</h2>
+  <div class="grid">
+    <article class="reveal"><h3>Music moments</h3><p>Interviews, snippets, performances and the clips that start a group chat.</p></article>
+    <article class="reveal"><h3>Producer content</h3><p>Beats, studio life and the jokes only people who live in a DAW understand.</p></article>
+    <article class="reveal"><h3>Local artist talent</h3><p>Smaller creators and up-and-coming artists, credited and put in front of new ears.</p></article>
+  </div>
+  <p class="note reveal">We always credit creators for their original content. If you made something we posted and want it changed or taken down, <a href="#submit">tell us</a> and we'll sort it the same day.</p>
+</section>
+
+<section id="follow" class="band alt">
+  <h2 class="reveal">Follow NMR</h2>
+  <div class="links reveal">
+    <a href="https://www.instagram.com/notmusicrelated/"><strong>Instagram</strong><span>@notmusicrelated</span></a>
+    <a href="https://www.tiktok.com/@notmusicrelated"><strong>TikTok</strong><span>@notmusicrelated</span></a>
+    <a href="https://www.youtube.com/channel/UCM_rY8naPKr2f292uIQFhOw"><strong>YouTube</strong><span>NMR</span></a>
+    <a href="https://open.spotify.com/user/31ixq6hflspxvg35gq66u4gwdaoq"><strong>Spotify</strong><span>NMR playlists</span></a>
+  </div>
+</section>
+
+<section id="submit" class="band">
+  <h2 class="reveal">Send us a clip</h2>
+  <p class="reveal">Made a skit, a beat video or a performance you want seen? DM <a href="https://www.instagram.com/notmusicrelated/">@notmusicrelated</a> on Instagram or TikTok with the link and your handle. Artists and creators can also email <a class="email" href="mailto:contact@notmusicrelated.com">contact@notmusicrelated.com</a>.</p>
+</section>
+</main>
+
+<footer>
+  <p>© <span id="y">2026</span> NMR – Not Music Related</p>
+  <p><a href="/privacy/">Privacy policy</a> · <a href="/terms/">Terms</a> · <a href="/data-deletion/">Data deletion</a></p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+document.getElementById('y').textContent = new Date().getFullYear();
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .15});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+const canvas = document.getElementById('scene');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let ok = !!window.THREE;
+let renderer;
+if (ok) { try { renderer = new THREE.WebGLRenderer({canvas, antialias: true, alpha: true}); } catch (e) { ok = false; } }
+if (!ok) { canvas.hidden = true; document.getElementById('fallback').hidden = false; }
+else {
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const scene = new THREE.Scene();
+  const cam = new THREE.PerspectiveCamera(38, 1, .1, 100);
+  cam.position.set(0, 0, 13);
+
+  scene.add(new THREE.HemisphereLight(0xe9d5ff, 0x1a0633, .75));
+  const key = new THREE.DirectionalLight(0xffffff, .9); key.position.set(5, 6, 8); scene.add(key);
+  const rim = new THREE.PointLight(0xa855ff, 2.2, 30); rim.position.set(-6, -3, 4); scene.add(rim);
+  const core = new THREE.PointLight(0xd946ef, 1.6, 12); scene.add(core);
+
+  const rig = new THREE.Group(); scene.add(rig);
+  const cableMat = new THREE.MeshStandardMaterial({color: 0xe7defa, metalness: .35, roughness: .32});
+  const plugMat = new THREE.MeshStandardMaterial({color: 0xc9c2d6, metalness: .9, roughness: .2});
+  const glowMat = new THREE.MeshBasicMaterial({color: 0xc084fc});
+  const hotMat = new THREE.MeshBasicMaterial({color: 0xff4fd8});
+
+  const N = innerWidth < 640 ? 90 : 150;
+  const golden = Math.PI * (3 - Math.sqrt(5));
+  const glows = [];
+  for (let i = 0; i < N; i++) {
+    const y = 1 - (i / (N - 1)) * 2, r = Math.sqrt(1 - y * y), th = golden * i;
+    const dir = new THREE.Vector3(Math.cos(th) * r, y, Math.sin(th) * r);
+    const side = new THREE.Vector3().crossVectors(dir, new THREE.Vector3(0, 1, 0.3)).normalize();
+    const len = 3.4 + Math.random() * 1.2, twist = .5 + Math.random() * .6;
+    const pts = [];
+    for (let k = 0; k <= 6; k++) {
+      const t = k / 6;
+      pts.push(dir.clone().multiplyScalar(.6 + t * len).add(side.clone().multiplyScalar(Math.sin(t * Math.PI) * twist)));
+    }
+    const curve = new THREE.CatmullRomCurve3(pts);
+    rig.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 28, .055, 6, false), cableMat));
+    const end = curve.getPoint(1), tan = curve.getTangent(1);
+    const plug = new THREE.Mesh(new THREE.CylinderGeometry(.085, .085, .32, 10), plugMat);
+    plug.position.copy(end).add(tan.clone().multiplyScalar(.12));
+    plug.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), tan);
+    rig.add(plug);
+    const glow = new THREE.Mesh(new THREE.SphereGeometry(.075, 10, 8), i % 7 ? glowMat : hotMat);
+    glow.position.copy(end).add(tan.clone().multiplyScalar(.31));
+    rig.add(glow); glows.push(glow);
+  }
+  rig.add(new THREE.Mesh(new THREE.SphereGeometry(.75, 32, 24), new THREE.MeshStandardMaterial({color: 0x241046, metalness: .6, roughness: .4, emissive: 0x3b0f78, emissiveIntensity: .5})));
+
+  const size = () => {
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    renderer.setSize(w, h, false); cam.aspect = w / h;
+    cam.position.z = w < 640 ? 24 : w < 1100 ? 19 : 15;
+    rig.position.x = w > 900 ? 3 : 0; rig.position.y = w > 900 ? .3 : 2.2;
+    cam.updateProjectionMatrix();
+  };
+  const ro = new ResizeObserver(size); ro.observe(canvas); size();
+
+  let dragging = false, lx = 0, ly = 0, vx = .0025, vy = 0, mx = 0, my = 0;
+  canvas.addEventListener('pointerdown', e => { dragging = true; lx = e.clientX; ly = e.clientY; canvas.setPointerCapture(e.pointerId); });
+  canvas.addEventListener('pointerup', () => { dragging = false; });
+  canvas.addEventListener('pointermove', e => {
+    mx = (e.clientX / innerWidth - .5); my = (e.clientY / innerHeight - .5);
+    if (!dragging) return;
+    vx = (e.clientX - lx) * .0006; vy = (e.clientY - ly) * .0006; lx = e.clientX; ly = e.clientY;
+    rig.rotation.y += vx * 6; rig.rotation.x += vy * 6;
+  });
+
+  let visible = true;
+  const vis = new IntersectionObserver(([e]) => { visible = e.isIntersecting; }); vis.observe(canvas);
+  const clock = new THREE.Clock();
+  const frame = () => {
+    const t = clock.getElapsedTime();
+    if (visible) {
+      if (!dragging) { vx += (.0025 - vx) * .02; vy *= .95; rig.rotation.y += vx; rig.rotation.x += vy; }
+      rig.rotation.z += ((-my * .25) - rig.rotation.z) * .03;
+      scene.rotation.y += ((mx * .3) - scene.rotation.y) * .03;
+      glows.forEach((g, i) => g.scale.setScalar(1 + .35 * Math.sin(t * 2.4 + i)));
+      core.intensity = 1.4 + .4 * Math.sin(t * 1.7);
+      renderer.render(scene, cam);
+    }
+    if (!still) requestAnimationFrame(frame);
+  };
+  rig.rotation.set(.35, .6, 0);
+  frame();
+}
+}
+</script>
+</body>
+</html>
